@@ -12,5 +12,5 @@
 - [ ] leds
 - [x] magnetometer (bmm056)
 - [ ] rtc
-- [ ] touchpanel (S7300)
+- [x] touchpanel (S7300) (maybe done)
 - [ ] vibrator
