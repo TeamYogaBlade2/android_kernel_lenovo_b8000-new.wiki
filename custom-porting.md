@@ -1,16 +1,16 @@
-- [x] accelerometer (bma056)
-- [ ] alsps
-- [ ] battery
-- [ ] camera
-- [ ] core
-- [ ] dct
-- [ ] flashlight
-- [ ] gyroscope
-- [ ] headset
-- [ ] jogball
-- [ ] kpd
-- [ ] leds
-- [x] magnetometer (bmm056)
-- [ ] rtc
-- [x] touchpanel (S7300) (maybe done)
-- [ ] vibrator
+- [x] accelerometer (`bma056`)
+- [ ] alsps (`al3320x`)
+- [ ] battery (`battery`)
+- [ ] camera (`camera`)
+- [ ] core (`src`)
+- [ ] dct (`dct`) https://github.com/TeamYogaBlade2/note/wiki/GPIO-Pins
+- [x] flashlight (`dummy_flashlight`)
+- [x] gyroscope (none)
+- [ ] headset (`accdet`)
+- [x] jogball (unknown)
+- [ ] kpd (`kpd`)
+- [ ] leds (`mt65xx`)
+- [x] magnetometer (`bmm056`)
+- [ ] rtc (`rtc`)
+- [x] touchpanel (`S7300`) (maybe done)
+- [ ] vibrator (`vibrator`)
