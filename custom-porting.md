@@ -1,34 +1,36 @@
-- [x] accelerometer (`bma056`)
+## blade10 wifi
+
+- [x] accelerometer (`bma056`) untested
 - [ ] alsps (`al3320x`)
-- [ ] barometer
-- [ ] battery (`battery`)
+- [x] barometer (none)
+- [ ] battery (`battery`) tune?
 - [ ] btwlanem/btwlanem
-- [ ] cam_cal
-- [ ] camera (`camera`)
-- [ ] ccci
+- [x] cam_cal (`a5142otp`) untested
+- [ ] camera (`camera`) tune?
+- [ ] ccci (none?)
 - [ ] core (`src`)
 - [ ] dct (`dct`) https://github.com/TeamYogaBlade2/note/wiki/GPIO-Pins
-- [ ] eeprom
-- [ ] extmd
+- [x] eeprom (`dummy_eeprom`)
+- [ ] extmd (none?)
 - [x] flashlight (`dummy_flashlight`)
-- [ ] fm
+- [ ] fm (mt6628)
 - [x] gyroscope (none)
-- [ ] hdmi
+- [x] hdmi (none)
 - [ ] headset (`accdet`)
-- [ ] imgsensor
+- [x] imgsensor (`a5142_mipi_raw` `ov9760_mipi_raw` `ov9726_mipi_raw`) untested
 - [x] jogball (unknown)
 - [ ] kpd (`kpd`)
-- [x] lcm
+- [x] lcm (`cm_hx8896a01_dsi_vdo` `cm_hx8896a01_dsi_vdo_boe)
 - [ ] leds (`mt65xx`)
-- [ ] lens
-- [x] magnetometer (`bmm056`)
-- [ ] matv
-- [ ] multibridge
+- [x] lens (`fm50af` `dummy_lens`) untested
+- [x] magnetometer (`bmm056`) untested
+- [x] matv (none)
+- [x] multibridge (none)
 - [ ] ofn
 - [ ] rtc (`rtc`)
 - [ ] sepolicy
-- [ ] sound
-- [ ] ssw
-- [x] touchpanel (`S7300`) (not working?)
+- [x] sound (`amp_sn2145b`) untested
+- [x] ssw (`ssw_generic`) untested
+- [x] touchpanel (`S7300`) not working?
 - [ ] vibrator (`vibrator`)
 - [ ] wifi
