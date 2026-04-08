@@ -1,16 +1,34 @@
 - [x] accelerometer (`bma056`)
 - [ ] alsps (`al3320x`)
+- [ ] barometer
 - [ ] battery (`battery`)
+- [ ] btwlanem/btwlanem
+- [ ] cam_cal
 - [ ] camera (`camera`)
+- [ ] ccci
 - [ ] core (`src`)
 - [ ] dct (`dct`) https://github.com/TeamYogaBlade2/note/wiki/GPIO-Pins
+- [ ] eeprom
+- [ ] extmd
 - [x] flashlight (`dummy_flashlight`)
+- [ ] fm
 - [x] gyroscope (none)
+- [ ] hdmi
 - [ ] headset (`accdet`)
+- [ ] imgsensor
 - [x] jogball (unknown)
 - [ ] kpd (`kpd`)
+- [x] lcm
 - [ ] leds (`mt65xx`)
+- [ ] lens
 - [x] magnetometer (`bmm056`)
+- [ ] matv
+- [ ] multibridge
+- [ ] ofn
 - [ ] rtc (`rtc`)
-- [x] touchpanel (`S7300`) (maybe done)
+- [ ] sepolicy
+- [ ] sound
+- [ ] ssw
+- [x] touchpanel (`S7300`) (not working?)
 - [ ] vibrator (`vibrator`)
+- [ ] wifi
